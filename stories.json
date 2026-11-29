@@ -1,0 +1,367 @@
+{
+ "date_long": "SUNDAY, 29 NOVEMBER 2026",
+ "footer_sources": "Every story above was reported today, Sunday 29 November 2026 (UTC). Sources named per story.",
+ "key_numbers": [
+  {
+   "label": "killed in Honduras bus crash",
+   "value": "9"
+  },
+  {
+   "label": "injured in Honduras crash",
+   "value": "28"
+  },
+  {
+   "label": "Houthis neutralized in Yemen",
+   "value": "87"
+  },
+  {
+   "label": "Yemeni military operations",
+   "value": "770+"
+  },
+  {
+   "label": "Algeria local election turnout",
+   "value": "34.5%"
+  },
+  {
+   "label": "India runs behind NZ at lunch",
+   "value": "150"
+  }
+ ],
+ "lead": [
+  {
+   "category": "POLITICS",
+   "city": "MADRID",
+   "country": "SPAIN",
+   "headline": "Spain votes in election with far right in sight of power",
+   "lat": 40.42,
+   "lon": -3.7,
+   "region": "EUROPE",
+   "scene": "crowd",
+   "source": "Reuters",
+   "stat": "VOTE",
+   "status": "CONFIRMED",
+   "summary": "Polls opened 09:00-20:00 CET for Spain's general election. PM Pedro Sanchez seeks another term as the far-right Vox party eyes power for the first time since Franco."
+  },
+  {
+   "category": "DISASTER",
+   "city": "TEGUCIGALPA",
+   "country": "HONDURAS",
+   "headline": "Bus plunges into ravine after collision, kills 9",
+   "lat": 14.07,
+   "lon": -87.21,
+   "region": "AMERICAS",
+   "scene": "crash",
+   "source": "StreetInsider",
+   "stat": "9 dead",
+   "status": "REPORTED",
+   "summary": "A bus plunged into a ravine after colliding with a pickup, killing at least 9 and injuring 28. The crash was reported 00:06 UTC on 29 November."
+  },
+  {
+   "category": "CONFLICT",
+   "city": "RAMALLAH",
+   "country": "PALESTINE",
+   "headline": "Settlers attack West Bank villages, shoot 3 Palestinians",
+   "lat": 31.9,
+   "lon": 35.2,
+   "region": "MIDDLE EAST",
+   "scene": "fire",
+   "source": "Anadolu",
+   "stat": "3 shot",
+   "status": "REPORTED",
+   "summary": "Israeli settlers shot 3 Palestinians, seized homes and torched a vehicle in attacks across the West Bank overnight. Electricity workers were assaulted near Ramallah."
+  }
+ ],
+ "cards": [
+  {
+   "category": "DIPLOMACY",
+   "city": "JERUSALEM",
+   "country": "ISRAEL",
+   "headline": "Netanyahu offers Eisenkot to lead first in unity government",
+   "lat": 31.78,
+   "lon": 35.22,
+   "region": "MIDDLE EAST",
+   "scene": "pact",
+   "source": "Washington Post",
+   "stat": "ROTATION",
+   "status": "REPORTED",
+   "summary": "Netanyahu offered rival Eisenkot to serve as PM first under a power-sharing deal. Netanyahu reportedly seeks up to 4 more months before any handover."
+  },
+  {
+   "category": "ENERGY",
+   "city": "STRAIT OF HORMUZ",
+   "country": "IRAN",
+   "headline": "Oil tanker catches fire after hitting mine in Hormuz",
+   "lat": 26.57,
+   "lon": 56.25,
+   "region": "MIDDLE EAST",
+   "scene": "fire",
+   "source": "Anadolu",
+   "stat": "MINE",
+   "status": "REPORTED",
+   "summary": "A tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran's army said. Iran says the strait stays shut until its terms are met."
+  },
+  {
+   "category": "DEFENSE",
+   "city": "RIYADH",
+   "country": "SAUDI ARABIA",
+   "headline": "Saudi-led coalition intercepts Houthi missiles, vows response",
+   "lat": 24.71,
+   "lon": 46.68,
+   "region": "MIDDLE EAST",
+   "scene": "missile",
+   "source": "Anadolu",
+   "stat": "3",
+   "status": "REPORTED",
+   "summary": "The Saudi-led coalition said it intercepted Houthi missiles targeting southern Saudi Arabia and vowed to respond. A 2022 ceasefire has collapsed."
+  },
+  {
+   "category": "SPORT",
+   "city": "CHRISTCHURCH",
+   "country": "NEW ZEALAND",
+   "headline": "India avoids follow-on, trails NZ by 150 at lunch day 3",
+   "lat": -43.53,
+   "lon": 172.64,
+   "region": "OCEANIA",
+   "scene": "ball",
+   "stat": "206-8",
+   "source": "Reuters",
+   "status": "CONFIRMED",
+   "summary": "India reached 206-8 at lunch replying to NZ's 356, avoiding the follow-on. Rishabh Pant overtook Stokes as the highest six-hitter in WTC history."
+  },
+  {
+   "category": "SOCIETY",
+   "city": "KYIV",
+   "country": "UKRAINE",
+   "headline": "World remembers Holodomor, death by starvation 1932-1933",
+   "lat": 50.45,
+   "lon": 30.52,
+   "region": "EUROPE",
+   "scene": "calendar",
+   "source": "Anadolu",
+   "stat": "1932-33",
+   "status": "CONFIRMED",
+   "summary": "The world marked Holodomor Remembrance Day, commemorating millions who died by starvation in Soviet Ukraine in 1932-1933. Reported 02:29 UTC."
+  },
+  {
+   "category": "CONFLICT",
+   "city": "SANA'A",
+   "country": "YEMEN",
+   "headline": "Yemeni army says 87 Houthis neutralized in 770 operations",
+   "lat": 15.37,
+   "lon": 44.19,
+   "region": "MIDDLE EAST",
+   "scene": "barrage",
+   "source": "Anadolu",
+   "stat": "87",
+   "status": "REPORTED",
+   "summary": "Yemen's army said it neutralized 87 Houthis in over 770 military operations. The Houthis did not immediately comment on the army's statement."
+  },
+  {
+   "category": "POLITICS",
+   "city": "ALGIERS",
+   "country": "ALGERIA",
+   "headline": "Low turnout shadows Algeria's local elections",
+   "lat": 36.75,
+   "lon": 3.06,
+   "region": "AFRICA",
+   "scene": "crowd",
+   "source": "Arab Weekly",
+   "stat": "34.5%",
+   "status": "REPORTED",
+   "summary": "Algeria's local elections saw turnout reach 34.5%, reported 29 November. Voting was held 28 November; results were reported on the 29th."
+  },
+  {
+   "category": "DIPLOMACY",
+   "city": "BEIJING",
+   "country": "CHINA",
+   "headline": "China says 'reunification' cannot be stopped after Taiwan vote",
+   "lat": 39.9,
+   "lon": 116.4,
+   "region": "ASIA",
+   "scene": "summit",
+   "source": "US News",
+   "stat": "TAIWAN",
+   "status": "REPORTED",
+   "summary": "China said reunification with Taiwan cannot be stopped, in a statement issued 29 November after Taiwan's local elections. Reported 01:30 UTC."
+  },
+  {
+   "category": "TECHNOLOGY",
+   "city": "BROWNSVILLE",
+   "country": "USA",
+   "headline": "Musk says Google wants to rent more computing from SpaceX",
+   "lat": 25.94,
+   "lon": -97.49,
+   "region": "AMERICAS",
+   "scene": "chip",
+   "source": "Anadolu",
+   "stat": "GOOGLE",
+   "status": "REPORTED",
+   "summary": "Elon Musk said Google is interested in renting more computing power from SpaceX. The remark was reported 00:37 UTC on 29 November."
+  },
+  {
+   "category": "DEFENSE",
+   "city": "MOSCOW",
+   "country": "RUSSIA",
+   "headline": "Russian diplomat warns US Caspian mission threatens states",
+   "lat": 55.75,
+   "lon": 37.62,
+   "region": "EUROPE",
+   "scene": "missile",
+   "source": "TASS",
+   "stat": "CASPIAN",
+   "status": "REPORTED",
+   "summary": "A Russian diplomat said the Pentagon's Caspian Sea mission threatens littoral states. Russia's ambassador to Iran made the remarks, reported 03:21."
+  }
+ ],
+ "brief": [
+  {
+   "headline": "Netanyahu seeks 4 more months in office before handover",
+   "source": "Anadolu",
+   "region": "MIDDLE EAST"
+  },
+  {
+   "headline": "Iraq fortifies border with Iran to curb smuggling",
+   "source": "Anadolu",
+   "region": "MIDDLE EAST"
+  },
+  {
+   "headline": "Hamas says Board of Peace failed on Gaza entry for committee",
+   "source": "Anadolu",
+   "region": "MIDDLE EAST"
+  },
+  {
+   "headline": "UN relief chief outraged by killing of 2 MSF workers in Gaza",
+   "source": "Anadolu",
+   "region": "GLOBAL"
+  },
+  {
+   "headline": "Israeli forces kill Palestinian in West Bank raid",
+   "source": "TRT World",
+   "region": "MIDDLE EAST"
+  },
+  {
+   "headline": "US rights group sues Trump admin for targeting critics",
+   "source": "Anadolu",
+   "region": "AMERICAS"
+  },
+  {
+   "headline": "Iran IRGC develops three new drones, Switchblade copy",
+   "source": "TASS",
+   "region": "MIDDLE EAST"
+  },
+  {
+   "headline": "Bushehr nuclear plant Unit 1 reconnected to Iran's grid",
+   "source": "TASS",
+   "region": "MIDDLE EAST"
+  },
+  {
+   "headline": "US seeks foothold near Iran via 'Trump Route', envoy says",
+   "source": "TASS",
+   "region": "GLOBAL"
+  },
+  {
+   "headline": "Arab coalition intercepts Houthi ballistic missile over Riyadh",
+   "source": "TASS",
+   "region": "MIDDLE EAST"
+  },
+  {
+   "headline": "Ukrainian attacks kill four including teen in DPR",
+   "source": "TASS",
+   "region": "EUROPE"
+  },
+  {
+   "headline": "At least 19 injured in protests on Albania's Independence Day",
+   "source": "TASS",
+   "region": "EUROPE"
+  },
+  {
+   "headline": "Fire at warehouse near Moscow spreads to 7,500 sq meters",
+   "source": "TASS",
+   "region": "EUROPE"
+  },
+  {
+   "headline": "Elon Musk accuses USAID of causing 'a lot of death'",
+   "source": "TASS",
+   "region": "AMERICAS"
+  },
+  {
+   "headline": "Canada, UK, 6 nations urge Palestinian elections by early 2027",
+   "source": "Anadolu",
+   "region": "GLOBAL"
+  },
+  {
+   "headline": "Pope Leo to ordain Nigerian priest as UK's first black bishop",
+   "source": "Vatican",
+   "region": "EUROPE"
+  },
+  {
+   "headline": "Magnitude 5.5 earthquake strikes off coast of New Zealand",
+   "source": "TASS",
+   "region": "OCEANIA"
+  },
+  {
+   "headline": "Pakistani PM holds space call with astronaut, greets crew",
+   "source": "Xinhua",
+   "region": "ASIA"
+  },
+  {
+   "headline": "Jurel half-century helps India avoid follow-on in Christchurch",
+   "source": "Rediff",
+   "region": "OCEANIA"
+  },
+  {
+   "headline": "Iran used Starlink in attacks on US forces, WaPo reports",
+   "source": "RT",
+   "region": "GLOBAL"
+  },
+  {
+   "headline": "M2.96 quake recorded 5 km west of Hermosa Beach, California",
+   "source": "USGS",
+   "region": "AMERICAS"
+  },
+  {
+   "headline": "Netanyahu, Eisenkot to meet for Israeli unity government talks",
+   "source": "Anadolu",
+   "region": "MIDDLE EAST"
+  }
+ ],
+ "date_check": [
+  "Afghanistan school blast kills 7 students, injures up to 99 - Nov 28, dropped",
+  "Taiwan local elections and nuclear referendum held - Nov 28, dropped",
+  "MSF says 2 staff killed in Israeli strike on Gaza clinic - Nov 28, dropped"
+ ],
+ "timeline": [
+  {
+   "label": "Honduras crash reported",
+   "time": "00:06"
+  },
+  {
+   "label": "Pope Leo bishop ordination",
+   "time": "00:03"
+  },
+  {
+   "label": "UN outraged at MSF deaths",
+   "time": "00:05"
+  },
+  {
+   "label": "Musk on Google-SpaceX",
+   "time": "00:37"
+  },
+  {
+   "label": "West Bank settler attacks",
+   "time": "00:55"
+  },
+  {
+   "label": "Hormuz tanker fire",
+   "time": "02:16"
+  },
+  {
+   "label": "Holodomor remembrance",
+   "time": "02:29"
+  },
+  {
+   "label": "Yemeni army operations",
+   "time": "03:28"
+  }
+ ]
+}
