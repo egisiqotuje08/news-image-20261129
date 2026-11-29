@@ -87,18 +87,18 @@
    "summary": "Netanyahu offered rival Eisenkot to serve as PM first under a power-sharing deal. Netanyahu reportedly seeks up to 4 more months before any handover."
   },
   {
-   "category": "ENERGY",
-   "city": "STRAIT OF HORMUZ",
-   "country": "IRAN",
-   "headline": "Oil tanker catches fire after hitting mine in Hormuz",
-   "lat": 26.57,
-   "lon": 56.25,
+   "category": "CONFLICT",
+   "city": "GAZA",
+   "country": "PALESTINE",
+   "headline": "Hamas says Board of Peace failed on Gaza entry",
+   "lat": 31.50,
+   "lon": 34.47,
    "region": "MIDDLE EAST",
-   "scene": "fire",
+   "scene": "pact",
    "source": "Anadolu",
-   "stat": "MINE",
+   "stat": "FAILED",
    "status": "REPORTED",
-   "summary": "A tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran's army said. Iran says the strait stays shut until its terms are met."
+   "summary": "Hamas said the Board of Peace failed to secure Gaza entry for a technocratic committee. The statement was reported 01:26 UTC on 29 November."
   },
   {
    "category": "DEFENSE",
@@ -112,7 +112,7 @@
    "source": "Anadolu",
    "stat": "3",
    "status": "REPORTED",
-   "summary": "The Saudi-led coalition said it intercepted Houthi missiles targeting southern Saudi Arabia and vowed to respond. A 2022 ceasefire has collapsed."
+   "summary": "The Saudi-led coalition said it intercepted three ballistic missiles aimed at Eastern Province and Riyadh and vowed to respond. Reported 00:08 UTC."
   },
   {
    "category": "SPORT",
@@ -225,9 +225,9 @@
    "region": "MIDDLE EAST"
   },
   {
-   "headline": "Hamas says Board of Peace failed on Gaza entry for committee",
-   "source": "Anadolu",
-   "region": "MIDDLE EAST"
+   "headline": "EigenCloud to unlock 36.82m EIGEN tokens in January",
+   "source": "TradingView",
+   "region": "GLOBAL"
   },
   {
    "headline": "UN relief chief outraged by killing of 2 MSF workers in Gaza",
@@ -285,9 +285,9 @@
    "region": "AMERICAS"
   },
   {
-   "headline": "Canada, UK, 6 nations urge Palestinian elections by early 2027",
-   "source": "Anadolu",
-   "region": "GLOBAL"
+   "headline": "Nations Championship finals weekend results in",
+   "source": "The Independent",
+   "region": "EUROPE"
   },
   {
    "headline": "Pope Leo to ordain Nigerian priest as UK's first black bishop",
@@ -295,14 +295,14 @@
    "region": "EUROPE"
   },
   {
-   "headline": "Magnitude 5.5 earthquake strikes off coast of New Zealand",
-   "source": "TASS",
+   "headline": "Brar clashes with Blundell in Christchurch Test",
+   "source": "cwibc.co.id",
    "region": "OCEANIA"
   },
   {
-   "headline": "Pakistani PM holds space call with astronaut, greets crew",
-   "source": "Xinhua",
-   "region": "ASIA"
+   "headline": "Hmong New Year celebrated in Minnesota",
+   "source": "WV News",
+   "region": "AMERICAS"
   },
   {
    "headline": "Jurel half-century helps India avoid follow-on in Christchurch",
@@ -310,9 +310,9 @@
    "region": "OCEANIA"
   },
   {
-   "headline": "Iran used Starlink in attacks on US forces, WaPo reports",
-   "source": "RT",
-   "region": "GLOBAL"
+   "headline": "Indian icon explodes with rage commentating Test",
+   "source": "Nine.com.au",
+   "region": "OCEANIA"
   },
   {
    "headline": "M2.96 quake recorded 5 km west of Hermosa Beach, California",
@@ -332,36 +332,20 @@
  ],
  "timeline": [
   {
-   "label": "Honduras crash reported",
+   "label": "Honduras crash",
    "time": "00:06"
   },
   {
-   "label": "Pope Leo bishop ordination",
-   "time": "00:03"
+   "label": "Nations results",
+   "time": "00:49"
   },
   {
-   "label": "UN outraged at MSF deaths",
-   "time": "00:05"
+   "label": "Hamas",
+   "time": "01:26"
   },
   {
-   "label": "Musk on Google-SpaceX",
-   "time": "00:37"
-  },
-  {
-   "label": "West Bank settler attacks",
-   "time": "00:55"
-  },
-  {
-   "label": "Hormuz tanker fire",
-   "time": "02:16"
-  },
-  {
-   "label": "Holodomor remembrance",
-   "time": "02:29"
-  },
-  {
-   "label": "Yemeni army operations",
-   "time": "03:28"
+   "label": "Spain polls open",
+   "time": "08:00"
   }
  ]
 }
